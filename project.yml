@@ -1,0 +1,69 @@
+name: Arqua
+options:
+  bundleIdPrefix: com.arqua
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+
+settings:
+  SWIFT_VERSION: "5.9"
+  IPHONEOS_DEPLOYMENT_TARGET: "16.0"
+
+targets:
+  Arqua:
+    type: application
+    platform: iOS
+    sources:
+      - path: Arqua
+        excludes:
+          - "**/*.md"
+    settings:
+      base:
+        PRODUCT_NAME: Arqua
+        PRODUCT_BUNDLE_IDENTIFIER: com.arqua.Arqua
+        INFOPLIST_FILE: Arqua/Info.plist
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        DEVELOPMENT_TEAM: ""
+      configs:
+        Debug:
+          SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+        Release:
+          SWIFT_OPTIMIZATION_LEVEL: "-O"
+    scheme:
+      testTargets:
+        - ArquaTests
+      gatherCoverageData: true
+    dependencies: []
+
+  ArquaTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - ArquaTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.arqua.ArquaTests
+        INFOPLIST_FILE: ArquaTests/Info.plist
+    dependencies:
+      - target: Arqua
+
+schemes:
+  Arqua:
+    build:
+      targets:
+        Arqua: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      gatherCoverageData: true
+      targets:
+        - ArquaTests
+    profile:
+      config: Release
+    analyze:
+      config: Debug
+    archive:
+      config: Release

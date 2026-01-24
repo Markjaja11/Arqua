@@ -1,0 +1,502 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 63;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		062FF9ED3147C5445B32C502 /* NavigationDestination.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B84E266AED0BD855283841D /* NavigationDestination.swift */; };
+		20007A4D70A53274CA37E17D /* ZoneDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AD1C25D85780AB0D4C6BBB4 /* ZoneDetailView.swift */; };
+		776D0EA2BEB156670E90C818 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9E9EC54760E018BD998FA48E /* Assets.xcassets */; };
+		AA23D4C1904665E2A1F051BE /* RatingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD046078E800865088B144D9 /* RatingView.swift */; };
+		BF94128B356A8D612C08462C /* ArquaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = ECD8759295D3B87416055C16 /* ArquaApp.swift */; };
+		CD29153510188626C4D0CBAA /* MapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71024C5096E645F892AB4EA8 /* MapView.swift */; };
+		D4BA483E59B10393477D7585 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B14A6E7A7FE208FDA20337E /* HistoryView.swift */; };
+		D578814996681BC7A2969B17 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B6302C02E3F1C0997FEA92A /* ContentView.swift */; };
+		EF0A1E9A93BE3EA2BE9A75D4 /* ArquaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7423151D89333471B89D10DB /* ArquaTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A1D4DDE99F7121E6621797B7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2B5F458EF4A4BACC3837DA1B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 08B9147A55CADC88C30D0061;
+			remoteInfo = Arqua;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		4AD1C25D85780AB0D4C6BBB4 /* ZoneDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ZoneDetailView.swift; sourceTree = "<group>"; };
+		4B14A6E7A7FE208FDA20337E /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		5B84E266AED0BD855283841D /* NavigationDestination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationDestination.swift; sourceTree = "<group>"; };
+		71024C5096E645F892AB4EA8 /* MapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapView.swift; sourceTree = "<group>"; };
+		7423151D89333471B89D10DB /* ArquaTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArquaTests.swift; sourceTree = "<group>"; };
+		8B6302C02E3F1C0997FEA92A /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		9E9EC54760E018BD998FA48E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B2924D86762D44351F4C037B /* ArquaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ArquaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD046078E800865088B144D9 /* RatingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RatingView.swift; sourceTree = "<group>"; };
+		D5A35C412CCD62208964A5A2 /* Arqua.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Arqua.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EC8530C222E7052E515C8DDE /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		ECD8759295D3B87416055C16 /* ArquaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArquaApp.swift; sourceTree = "<group>"; };
+		F59392741436697EC59E68B4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2BFAA317E406B4D36D63C5CC /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		32BF2FCAEFAC6C1643D6D6AE /* Rating */ = {
+			isa = PBXGroup;
+			children = (
+				CD046078E800865088B144D9 /* RatingView.swift */,
+			);
+			path = Rating;
+			sourceTree = "<group>";
+		};
+		578F6DEEDCDF5BE320F19B9D /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9E9EC54760E018BD998FA48E /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		8D2A62F2AD8240387F1EDB86 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				8B6302C02E3F1C0997FEA92A /* ContentView.swift */,
+				C6607DBABA4DA7542768862C /* Home */,
+				E76F42324E76C14C64CD4EB7 /* Map */,
+				32BF2FCAEFAC6C1643D6D6AE /* Rating */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A509A1A36ED8BF2B3323F552 = {
+			isa = PBXGroup;
+			children = (
+				C0A94653E54A111DECA82494 /* Arqua */,
+				EB138302A02689A875766A27 /* ArquaTests */,
+				DEFB9568C196BEDCA1084DB7 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C0A94653E54A111DECA82494 /* Arqua */ = {
+			isa = PBXGroup;
+			children = (
+				F59392741436697EC59E68B4 /* Info.plist */,
+				D80AC375D628E7FDA18980E0 /* App */,
+				DB1F42AD19E76CAB666954E6 /* Models */,
+				578F6DEEDCDF5BE320F19B9D /* Resources */,
+				2BFAA317E406B4D36D63C5CC /* Utilities */,
+				8D2A62F2AD8240387F1EDB86 /* Views */,
+			);
+			path = Arqua;
+			sourceTree = "<group>";
+		};
+		C6607DBABA4DA7542768862C /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				4B14A6E7A7FE208FDA20337E /* HistoryView.swift */,
+				4AD1C25D85780AB0D4C6BBB4 /* ZoneDetailView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		D80AC375D628E7FDA18980E0 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				ECD8759295D3B87416055C16 /* ArquaApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		DB1F42AD19E76CAB666954E6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				5B84E266AED0BD855283841D /* NavigationDestination.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DEFB9568C196BEDCA1084DB7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D5A35C412CCD62208964A5A2 /* Arqua.app */,
+				B2924D86762D44351F4C037B /* ArquaTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E76F42324E76C14C64CD4EB7 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				71024C5096E645F892AB4EA8 /* MapView.swift */,
+			);
+			path = Map;
+			sourceTree = "<group>";
+		};
+		EB138302A02689A875766A27 /* ArquaTests */ = {
+			isa = PBXGroup;
+			children = (
+				7423151D89333471B89D10DB /* ArquaTests.swift */,
+				EC8530C222E7052E515C8DDE /* Info.plist */,
+			);
+			path = ArquaTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		08B9147A55CADC88C30D0061 /* Arqua */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6C5811153EF6426C0AB8B97F /* Build configuration list for PBXNativeTarget "Arqua" */;
+			buildPhases = (
+				8887E6B34F07E0BD4350247B /* Sources */,
+				0B0A46DBA683A0D8EC3E5716 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Arqua;
+			packageProductDependencies = (
+			);
+			productName = Arqua;
+			productReference = D5A35C412CCD62208964A5A2 /* Arqua.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA4FB04BC82B6B38ADE36810 /* ArquaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 526E1140E1E4B041E5248CB1 /* Build configuration list for PBXNativeTarget "ArquaTests" */;
+			buildPhases = (
+				59EFEAC48E4AC47F96DB85BD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C13258293625EDB147CCEEEA /* PBXTargetDependency */,
+			);
+			name = ArquaTests;
+			packageProductDependencies = (
+			);
+			productName = ArquaTests;
+			productReference = B2924D86762D44351F4C037B /* ArquaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2B5F458EF4A4BACC3837DA1B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					08B9147A55CADC88C30D0061 = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = FEFA6A81EE8B93433F832171 /* Build configuration list for PBXProject "Arqua" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = A509A1A36ED8BF2B3323F552;
+			minimizedProjectReferenceProxies = 1;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				08B9147A55CADC88C30D0061 /* Arqua */,
+				AA4FB04BC82B6B38ADE36810 /* ArquaTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0B0A46DBA683A0D8EC3E5716 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				776D0EA2BEB156670E90C818 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		59EFEAC48E4AC47F96DB85BD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF0A1E9A93BE3EA2BE9A75D4 /* ArquaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8887E6B34F07E0BD4350247B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BF94128B356A8D612C08462C /* ArquaApp.swift in Sources */,
+				D578814996681BC7A2969B17 /* ContentView.swift in Sources */,
+				D4BA483E59B10393477D7585 /* HistoryView.swift in Sources */,
+				CD29153510188626C4D0CBAA /* MapView.swift in Sources */,
+				062FF9ED3147C5445B32C502 /* NavigationDestination.swift in Sources */,
+				AA23D4C1904665E2A1F051BE /* RatingView.swift in Sources */,
+				20007A4D70A53274CA37E17D /* ZoneDetailView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C13258293625EDB147CCEEEA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 08B9147A55CADC88C30D0061 /* Arqua */;
+			targetProxy = A1D4DDE99F7121E6621797B7 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		21A94AC5652338DBB6559A45 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Arqua/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.arqua.Arqua;
+				PRODUCT_NAME = Arqua;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		512A659C5371E32D39F8F352 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		67B2F40C8E75852105057822 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Arqua/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.arqua.Arqua;
+				PRODUCT_NAME = Arqua;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8B4354FA1EC063A3781CAAC3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		C86C8152FAB49E2C4406FE97 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = ArquaTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.arqua.ArquaTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Arqua.app/Arqua";
+			};
+			name = Release;
+		};
+		DFE4775ACA578D1D5F844D5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				INFOPLIST_FILE = ArquaTests/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.arqua.ArquaTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Arqua.app/Arqua";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		526E1140E1E4B041E5248CB1 /* Build configuration list for PBXNativeTarget "ArquaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DFE4775ACA578D1D5F844D5E /* Debug */,
+				C86C8152FAB49E2C4406FE97 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6C5811153EF6426C0AB8B97F /* Build configuration list for PBXNativeTarget "Arqua" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				21A94AC5652338DBB6559A45 /* Debug */,
+				67B2F40C8E75852105057822 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FEFA6A81EE8B93433F832171 /* Build configuration list for PBXProject "Arqua" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				512A659C5371E32D39F8F352 /* Debug */,
+				8B4354FA1EC063A3781CAAC3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 2B5F458EF4A4BACC3837DA1B /* Project object */;
+}
